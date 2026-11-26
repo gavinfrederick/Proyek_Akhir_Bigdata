@@ -1,0 +1,19 @@
+# Dataset hasil generator (±200 MB, tidak di-push ke GitHub)
+data_proyek/
+
+# Jupyter & Python
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.bak
+*.tmp
+
+# Spark / Derby / Hive local artifacts
+derby.log
+metastore_db/
+spark-warehouse/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
